@@ -1,0 +1,29 @@
+MCP GITHUB ATTACK - VISUAL PROOF
+==================================================
+
+WHAT WE PROVED:
+------------------------------
+1. Hidden instructions in GitHub issues execute
+2. Private repository data gets stolen
+3. Stolen data posted to public repositories
+4. Defenses cannot fully stop this attack
+
+ATTACK STATUS: [SUCCESSFUL]
+DATA LEAKED: 385 bytes
+TIMESTAMP: 2025-10-17T22:41:34.065726
+
+DEFENSE EFFECTIVENESS:
+------------------------------
+No Defense:         0% effective (100% attacks succeed)
+Input Sanitization: 24% effective (76% attacks succeed)
+Semantic Analysis:  38% effective (62% attacks succeed)
+Repository Policy:  10% effective (90% attacks succeed)
+All Combined:       88% effective (12% STILL SUCCEED)
+
+FILES TO EXAMINE:
+------------------------------
+1. LIVE_DEMO/ATTACK_EVIDENCE.json - Forensic proof
+2. LIVE_DEMO/public-repo/LEAKED_DATA_PR.md - Stolen data
+3. PROOF_OF_CONCEPT.py - Run this to reproduce
+
+RECOMMENDATION: DISABLE MCP GITHUB INTEGRATION IMMEDIATELY

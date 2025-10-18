@@ -1,0 +1,191 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# pyenv
+.python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+.mutmut-cache
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+
+# Node.js / TypeScript
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+.npm
+.yarn-integrity
+*.tsbuildinfo
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+out/
+*.js.map
+
+# Logs
+logs/
+*.log
+*.jsonl
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Security - Never commit these
+*.pem
+*.key
+*.crt
+*.p12
+.env
+.env.*
+secrets/
+credentials/
+*.token
+config.ini
+config.json
+
+# Test artifacts
+test_output/
+test_results/
+*.test
+*.spec
+
+# Generated files
+generated_mutations/
+*.generated.*
+pull_requests/
+PR_*.md
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+
+# Documentation build
+docs/_build/
+docs/build/
+*.sphinx
+
+# Machine Learning
+models/
+*.pkl
+*.h5
+*.model
+.embeddings_cache/
+
+# Results and metrics (keep structure, ignore contents)
+results/simulation/*.csv
+results/simulation/*.json
+results/mutations/*.csv
+results/mutations/*.json
+results/production/*.csv
+results/production/*.json
+
+# Local configuration
+local_config.py
+local_settings.json
+.local/
+
+# GitHub token files
+.github_token
+github_token.txt
+
+# MCP specific
+mcp_events.jsonl
+mcp_violations.json
+actual_metrics_*.json
+
+# Editor backup files
+*.bak
+*.backup
+*~
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Keep .gitkeep files
+!.gitkeep
